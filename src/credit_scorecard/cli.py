@@ -39,3 +39,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         generate_html_report(model, samples, narrative, mode, output_path=args.report)
         print(f"Saved HTML report to {args.report}")
     return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
